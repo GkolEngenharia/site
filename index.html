@@ -4,295 +4,523 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
-<title>GKOL Energia Solar</title>
-<meta name="description" content="Energia solar residencial, comercial e industrial em Tijucas/SC e região desde 2017. Projeto completo, homologação sem custo, garantia de até 30 anos e financiamento. Economize até 90% na conta de luz.">
+<title>Energia Solar em Tijucas e Região | GKOL</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="description" content="Energia solar em Tijucas/SC e região desde 2017. Projeto, instalação e homologação completos. Economize até 90% na conta de luz.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.gkol.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="GKOL Energia Solar">
-<meta property="og:title" content="GKOL Energia Solar · Tijucas e região">
-<meta property="og:description" content="Sua conta de luz pode cair até 90%. Projeto, instalação e homologação de energia solar em Tijucas/SC desde 2017.">
+<meta property="og:title" content="Energia Solar em Tijucas e Região | GKOL">
+<meta property="og:description" content="Sua conta de luz pode cair até 90%. Energia solar completa em Tijucas/SC desde 2017.">
 <meta property="og:url" content="https://www.gkol.com.br/">
-<meta property="og:image" content="https://www.gkol.com.br/img/logo-gkol.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"GKOL Soluções em Energia Solar","url":"https://www.gkol.com.br/","telephone":"+55-48-3263-4546","email":"comercial@gkol.com.br","foundingDate":"2017","address":{"@type":"PostalAddress","streetAddress":"R. Geraldo Rebelo, 2065, Universitário","addressLocality":"Tijucas","addressRegion":"SC","postalCode":"88201-570","addressCountry":"BR"},"sameAs":["https://www.instagram.com/gkol_energiasolar/"]}</script>
+<meta property="og:image" content="https://www.gkol.com.br/img/obras/edificio-beira-mar.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"GKOL Soluções em Energia Solar","url":"https://www.gkol.com.br/","telephone":"+55-48-3263-4546","email":"comercial@gkol.com.br","foundingDate":"2017","areaServed":"Tijucas e região, SC","address":{"@type":"PostalAddress","streetAddress":"R. Geraldo Rebelo, 2065, Universitário","addressLocality":"Tijucas","addressRegion":"SC","postalCode":"88201-570","addressCountry":"BR"},"sameAs":["https://www.instagram.com/gkol_energiasolar/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: business landing page, confident and clear
-   IDEA a sunny rooftop and the electricity bill it shrinks
-   PICTURE illustrated house with solar panels under a big sun, bill card dropping R$ 780 to R$ 78
-   COLOUR logo navy #00009f, logo blue #0071c6, sky #8fe0fe, sun yellow #ffc21a accent, white
-   TYPE Montserrat 800 (echoes the round logo) + Inter
-   LAYOUT laptop: text left, scene right in a sky band; phone: title, scene, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0f2c);--ink:light-dark(#0b1233,#eef2ff);--soft:light-dark(#4a5578,#b7c0e0);--navy:#00009f;--blue:#0071c6;--sky:#8fe0fe;--sun:#ffc21a;--panel:light-dark(#f1f7fd,#121a45);--line:light-dark(#dbe6f3,#26306a);--wa:#1fa855}
+/* VOICE occasion: a visual, fast landing page that people scroll, not read
+   IDEA the jobs themselves sell: big drone photos everywhere, words only as labels
+   PICTURE full-screen crossfading hero of real GKOL jobs; swipeable gallery; photo tiles for each solution
+   COLOUR navy #050a3d, GKOL blue, blue-to-purple gradient, three dots, sun yellow for numbers, white
+   TYPE Montserrat 800 + Inter
+   LAYOUT laptop: hero full screen with headline bottom-left; phone: same, photo behind, buttons stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070b2e);--ink:light-dark(#0b1233,#eef2ff);--soft:light-dark(#4a5578,#b7c0e0);--navy:#00009f;--deep:#050a3d;--blue:#0071c6;--sun:#ffc21a;--panel:light-dark(#f2f6fc,#10163f);--line:light-dark(#dde6f2,#252e66);--wa:#16a34a;--wag:linear-gradient(135deg,#2ee06f 0%,#22c55e 45%,#16a34a 100%);--grad:linear-gradient(135deg,#6a4fd0 0%,#3d63e0 45%,#1d8fe8 100%);--d1:#62c9f5;--d2:#2a7ff0;--d3:#4a3a9e}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0 0 .5em}
-h1{font-size:clamp(36px,5.4vw,60px);font-weight:800}
-h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
-h3{font-size:19px;font-weight:700}
-p{margin:0 0 1em}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(40px,6.4vw,78px);font-weight:800}
+h2{font-size:clamp(30px,4vw,48px);font-weight:800}
+p{margin:0}
 a{color:inherit}
-.wrap{max-width:1200px;margin:0 auto}
-.band{padding-block:clamp(48px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.lead{font-size:18px;color:var(--soft);max-width:60ch}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.kick{display:flex;align-items:center;gap:10px;color:var(--blue);font-weight:700;font-size:15px;margin-bottom:12px}
+.dots{display:inline-flex;gap:6px}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--d1)}
+.dots i:nth-child(2){background:var(--d2)}
+.dots i:nth-child(3){background:var(--d3)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 26px;border-radius:999px;font:700 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn.wa{background:var(--wa);color:#fff}
-.btn.ghost{border-color:currentColor}
-.btn svg{width:20px;height:20px;flex:none}
-header{position:sticky;top:0;z-index:10;background:#fff;color:#0b1233;border-bottom:1px solid #dbe6f3;padding:10px max(5vw,16px)}
-header .wrap{display:flex;align-items:center;gap:24px;justify-content:space-between}
-header img{height:46px;width:auto;display:block}
-nav{display:flex;gap:22px;flex-wrap:wrap;font-weight:500;font-size:15px}
-nav a{text-decoration:none}
-nav a:hover{color:var(--blue)}
-header .btn{min-height:42px;padding:8px 18px;font-size:15px}
-.hero{background:linear-gradient(180deg,#d8f4ff,#fff 85%);color:#0b1233}
-:root[data-theme=dark] .hero{background:linear-gradient(180deg,#0d2a66,var(--bg) 90%);color:var(--ink)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero{background:linear-gradient(180deg,#0d2a66,var(--bg) 90%);color:var(--ink)}}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
-.tag{display:inline-block;background:var(--navy);color:#fff;font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:18px}
-.hero .lead{color:inherit;opacity:.85}
-.ticks{list-style:none;padding:0;margin:22px 0 28px;display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:600}
-.ticks li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--sun);margin-right:8px;box-shadow:0 0 0 3px #ffc21a55}
+.btn.wa{background:var(--wag);color:#fff;box-shadow:0 6px 20px #22c55e66,inset 0 1px 0 #ffffff40}.btn.wa:hover{filter:brightness(1.06)}
+.btn.sun{background:var(--sun);color:#0b1233}
+.btn.line{border-color:#ffffffaa;color:#fff;background:#ffffff14;backdrop-filter:blur(4px)}
+.btn svg{width:22px;height:22px;flex:none}
+header{position:fixed;inset:0 0 auto 0;z-index:20;padding:12px max(5vw,16px);transition:background .25s,box-shadow .25s}
+header.solid{background:#fff;box-shadow:0 2px 18px #0b123314}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+nav{display:flex;gap:26px;font-weight:600;font-size:15px;color:#fff}
+header.solid nav{color:#0b1233}
+nav a{text-decoration:none;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:44px;padding:8px 18px;font-size:15px}
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;background:var(--deep);overflow:hidden;padding-top:120px}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.4s ease,transform 7s ease}
+.slides img.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050a3df5 0%,#050a3d99 45%,#050a3d33 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;background:#ffffff1c;border:1px solid #ffffff33;padding:7px 14px;border-radius:999px;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero .sub{font-size:clamp(18px,2vw,22px);margin:18px 0 30px;color:#dfe5ff;max-width:34ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.scene{position:relative;aspect-ratio:1.15}
-.scene svg{width:100%;height:100%;display:block}
-.bill{position:absolute;left:0;bottom:6%;background:#fff;color:#0b1233;border-radius:14px;padding:14px 18px;box-shadow:0 8px 24px #00009f22;font-size:14px;width:min(240px,60%)}
-.bill b{font-family:Montserrat;font-size:28px;display:block;line-height:1.1}
-.bill s{color:#8a93ad}
-.bill .eco{color:var(--wa);font-weight:700}
-.sec-head{max-width:720px;margin-bottom:36px}
-.calc{background:var(--navy);color:#fff}
-.calc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
-.calc .lead{color:#c9d3ff}
-.form{background:#ffffff14;border:1px solid #ffffff33;border-radius:18px;padding:24px;display:grid;gap:18px}
-.form label{font-weight:600;display:block;margin-bottom:6px}
-.form input[type=range]{width:100%;accent-color:var(--sun);height:28px}
-.form .val{font-family:Montserrat;font-weight:800;font-size:22px}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opts button{font:inherit;font-size:15px;color:#fff;background:transparent;border:1.5px solid #ffffff66;border-radius:999px;padding:9px 16px;cursor:pointer;min-height:44px}
-.opts button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#0b1233;font-weight:600}
-.result{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px;margin:4px 0 6px}
-.result div{background:#fff;color:#0b1233;border-radius:14px;padding:14px 16px}
-.result b{display:block;font-family:Montserrat;font-weight:800;font-size:clamp(24px,3vw,30px);color:var(--navy);white-space:nowrap}
-.result span{font-size:14px;color:#4a5578}
-.note{font-size:13px;color:#c9d3ff;margin:0}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
-.card p{color:var(--soft);flex:1}
-.card a{font-weight:600;color:var(--blue);text-decoration:none}
-.ico{width:48px;height:48px;border-radius:12px;background:var(--blue);display:grid;place-items:center;margin-bottom:16px}
-.ico svg{width:28px;height:28px}
-.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;counter-reset:s}
-.steps li{counter-increment:s;border-top:4px solid var(--sun);padding-top:16px}
-.steps li::before{content:counter(s);font-family:Montserrat;font-weight:800;font-size:44px;color:var(--blue);line-height:1;display:block;margin-bottom:8px}
-.steps p{color:var(--soft);font-size:15px}
-.why{background:var(--panel)}
-.why ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px}
-.why li b{display:block;font-family:Montserrat;font-size:17px;margin-bottom:4px}
-.why li{color:var(--soft);font-size:15px;border-left:3px solid var(--blue);padding-left:14px}
-.why li b{color:var(--ink)}
-.fin .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips span{border:1.5px solid var(--line);border-radius:12px;padding:12px 18px;font-weight:600;background:var(--bg)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
-.values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
-.values div{background:var(--panel);border-radius:14px;padding:16px;font-weight:600}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{font-weight:600;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.chipsrow{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-weight:600;font-size:15px}
+.chipsrow span{display:flex;align-items:center;gap:8px}
+.chipsrow svg{width:20px;height:20px;color:var(--sun)}
+.pager{display:flex;gap:8px;margin-top:28px}
+.pager button{width:34px;height:6px;border-radius:9px;border:0;background:#ffffff55;cursor:pointer;padding:0}
+.pager button.on{background:var(--sun)}
+.stats{background:var(--grad);color:#fff;padding-block:30px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.stats b{display:block;font-family:Montserrat;font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1;white-space:nowrap}
+.stats span{font-size:15px;color:#e3e8ff}
+.stats b span{font-size:inherit;color:inherit}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:16/9;color:#fff;text-decoration:none;background:var(--deep)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:none}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050a3dcc,#050a3d00 38%)}
+.tile div{position:absolute;left:20px;right:20px;bottom:20px;z-index:1}
+.tile h3{font-size:21px;margin-bottom:6px;text-shadow:0 2px 10px #000c}
+.tile span{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px;color:var(--sun)}
+.gal-wrap{position:relative}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 min(78%,620px);margin:0;scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--deep)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:14px;bottom:14px;background:#fffffff0;color:#0b1233;font-weight:700;font-family:Montserrat;padding:9px 14px;border-radius:12px;font-size:15px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
+.arrows button:hover{border-color:var(--blue);color:var(--blue)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px 22px;text-align:left}
+.steps .ic{width:58px;height:58px;border-radius:16px;background:var(--grad);display:grid;place-items:center;margin-bottom:18px;color:#fff}
+.steps .ic svg{width:30px;height:30px}
+.steps b{display:block;font-family:Montserrat;font-size:19px;margin-bottom:4px}
+.steps span{color:var(--soft);font-size:15px}
+.steps small{display:block;font-weight:800;color:var(--blue);font-family:Montserrat;margin-bottom:6px}
+.sim{background:var(--deep);color:#fff}
+.sim .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.sim .kick{color:var(--d1)}
+.big{font-family:Montserrat;font-weight:800;font-size:clamp(56px,8vw,104px);line-height:1;color:var(--sun);white-space:nowrap}
+.sim label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:10px;gap:10px}
+.sim output{font-family:Montserrat;font-weight:800;font-size:22px}
+.sim input[type=range]{width:100%;accent-color:var(--sun);height:30px}
+.box{background:#ffffff10;border:1px solid #ffffff2a;border-radius:24px;padding:30px}
+.mini{display:flex;gap:28px;margin:18px 0 24px;flex-wrap:wrap}
+.mini b{font-family:Montserrat;font-size:26px;display:block}
+.mini span{color:#c9d3ff;font-size:14px}
+.note{font-size:13px;color:#aab4e6;margin-top:12px}
+.who .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.who p.lead{font-size:19px;color:var(--soft);margin:18px 0 26px;max-width:46ch}
+.person{position:relative;margin:48px 18px 64px 0}
+.person::before{content:"";position:absolute;inset:-18px -18px 18px 18px;border-radius:30px;background:var(--grad)}
+.person img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;border-radius:24px}
+.person .card{position:absolute;z-index:2;left:-14px;bottom:-46px;width:min(66%,340px);background:#fff;color:#0b1233;border-radius:18px;padding:16px 20px;box-shadow:0 14px 34px #1b1f5a33}
+.person .card b{display:block;font-family:Montserrat;font-size:17px;line-height:1.25;margin-bottom:4px}
+.person .card span{font-size:14px;color:#4a5578}
+.person .dots{position:absolute;left:0;top:-46px;z-index:2}
+.person .dots i{width:18px;height:18px}
+.banks{background:var(--panel)}
+.banks .wrap{display:block}
+.blist{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.blist li{display:flex;gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.blist .lg{flex:none;width:84px;height:84px;overflow:hidden;padding:6px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px #0b123312;display:grid;place-items:center;font:800 22px Montserrat,sans-serif;color:var(--c)}
+.blist .lg img{width:100%;height:100%;object-fit:contain}
+.blist b{display:block;font-family:Montserrat;font-size:19px;margin-bottom:2px}
+.blist div span{color:var(--soft);font-size:16px;line-height:1.4}
+@media(max-width:820px){.blist{grid-template-columns:minmax(0,1fr)}}
+.bk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.bk span{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 16px;font-weight:700;background:var(--bg);font-family:Montserrat;line-height:1.2}
+.bk i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.faq{max-width:860px;margin:0 auto}
+details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:10px}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-size:24px;line-height:1;color:var(--blue)}
 details[open] summary::after{content:"–"}
-details p{color:var(--soft);margin:10px 0 0}
-.final{background:var(--blue);color:#fff;text-align:left}
-.final .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
-.final h2{margin:0}
-.final .btn.ghost{color:#fff}
-footer{background:#06063f;color:#d5dbff;font-size:15px}
-footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
-footer h3{color:#fff;font-size:16px}
+details p{color:var(--soft);margin-top:10px}
+.final{position:relative;color:#fff;overflow:hidden;text-align:center}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.final{padding-top:110px;padding-bottom:110px}.final img{object-position:50% 45%}.final::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 46% 60% at 50% 50%,#06104a99 0%,#06104a4d 55%,#06104a00 100%)}.final h2,.final p{text-shadow:0 2px 12px #000a}
+.final .wrap{position:relative;z-index:1;display:grid;justify-items:center;gap:18px}
+.final p{font-size:19px;color:#fff;font-weight:600}
+footer{background:#03062a;color:#c3cbf0;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+footer b{display:block;color:#fff;font-family:Montserrat;margin-bottom:8px}
 footer a{text-decoration:none}
 footer a:hover{text-decoration:underline}
-footer .copy{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:18px;font-size:13px;color:#9aa3d6}
-@media(max-width:980px){.grid4,.why ul{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:820px){nav{display:none}.hero .wrap,.calc .wrap,.fin .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.grid4,.why ul,.steps,.values{grid-template-columns:minmax(0,1fr)}header img{height:38px}header .btn span{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}#rays{animation:none!important}}
-@keyframes spin{to{transform:rotate(360deg)}}
-</style>
+footer .copy{grid-column:1/-1;border-top:1px solid #ffffff1f;padding-top:18px;font-size:13px;color:#8f98c9}
+.float{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:62px;height:62px;border-radius:50%;background:var(--wag);display:grid;place-items:center;box-shadow:0 10px 26px #22c55e80,inset 0 1px 0 #ffffff40;animation:pulse 2.6s infinite}
+.float svg{width:34px;height:34px;color:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #22c55e99}70%{box-shadow:0 0 0 18px #22c55e00}100%{box-shadow:0 0 0 0 #1fa85500}}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+.vs h2 em{font-style:italic;color:var(--blue)}
+.vsl{color:var(--soft);font-size:18px;max-width:62ch;margin-top:14px}
+.vsg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vc{border-radius:24px;padding:28px 30px;display:flex;flex-direction:column;gap:10px}
+.vc small{font-weight:700;font-size:15px}
+.vc h3{font-size:clamp(20px,2.2vw,26px);line-height:1.2}
+.vc.old{background:var(--panel);border:1px solid var(--line)}
+.vc.old small{color:#8a93ad}
+.vc.new{background:var(--grad);color:#fff}
+.vc.new small{color:var(--sun)}
+.fat{margin-top:18px;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:26px 30px}
+.ft{display:block;font-family:Montserrat;font-size:19px;margin-bottom:14px}
+.bills{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:18px;align-items:center}
+.bill{background:#fff;color:#0b1233;border-radius:14px 14px 0 0;padding:20px 22px 26px;box-shadow:0 10px 26px #0b123318;position:relative;--zz:radial-gradient(circle at 8px -2px,transparent 9px,#fff 10px)}
+.bill::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:12px;background:var(--zz);background-size:16px 12px}
+.bh{display:flex;align-items:center;gap:10px;border-bottom:2px dashed #dbe3ee;padding-bottom:12px;margin-bottom:14px;flex-wrap:wrap}
+.bh svg{width:26px;height:26px;color:#ffc21a;background:#0b1233;border-radius:8px;padding:4px}
+.bh span{font-family:Montserrat;font-weight:800}
+.bh em{font-style:normal;margin-left:auto;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.b1 .bh em{background:#ffe5e5;color:#c62828}
+.b2 .bh em{background:#e3f6e8;color:#1a7f3c}
+.bl{margin-bottom:10px;font-size:14px;color:#4a5578}
+.bl i{display:block;height:10px;border-radius:6px;background:#9aa3b8;width:var(--w);margin-top:5px;transition:width 1.2s ease}
+.bl i.c{background:var(--sun)}
+.bl i.m{background:var(--d3)}
+.js .fat:not(.in) .bl i{width:0}
+.bt{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #0b1233;padding-top:12px;margin-top:14px;gap:10px}
+.bt span{font-weight:700}
+.bt strong{font-family:Montserrat;font-weight:800;font-size:clamp(26px,3vw,36px);white-space:nowrap}
+.b1 .bt strong{color:#c62828}
+.b2 .bt strong{color:#1a7f3c}
+.pr{position:relative;overflow:hidden;background:#06103f;border:0;color:#fff;padding:34px 30px 30px}
+.prbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.pr::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06103fd9,#06103f99 50%,#06103fe6)}
+.pr>*{position:relative;z-index:2}.pr>.prbg{position:absolute;z-index:0}.pr::before{z-index:1}
+.bill .il{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%) rotate(-10deg);border:2px solid currentColor;border-radius:8px;padding:4px 12px;font:800 13px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#0b123340;white-space:nowrap;pointer-events:none}
+.bt span{white-space:nowrap}
+.prt{text-align:center;font-size:clamp(22px,3vw,34px);margin-bottom:28px}
+.prt em{display:block;font-style:italic;color:var(--sun);font-size:1.35em;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+.bw{display:flex;flex-direction:column;align-items:center}
+.badge{display:flex;flex-direction:column;align-items:center;color:#fff;border-radius:16px;padding:6px 20px 7px;margin-bottom:-10px;position:relative;z-index:2;font-size:13px;font-weight:600;box-shadow:0 6px 16px #0006}
+.badge b{font-family:Montserrat;font-size:22px;line-height:1.05;font-weight:800}
+.badge.red{background:#d32f2f}
+.badge.green{background:#1e9e4a}
+.bw .bill{width:100%}
+.br{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#4a5578;padding:7px 0;border-bottom:1px solid #e6ebf2}
+.br b{color:#0b1233;white-space:nowrap}
+.bt strong{position:relative;padding:4px 10px}
+.ring{position:absolute;inset:-8px -14px;width:calc(100% + 28px);height:calc(100% + 16px);pointer-events:none}
+.pr .bt{background:#ffe27a;margin:14px -22px -26px;padding:12px 22px;border-top:0}
+.pr .bt span{font-size:14px;letter-spacing:.02em}
+.pr .b1 .bt strong{color:#0b1233}
+.pr .b2 .bt strong{color:#0b1233}
+.arrow{width:70px;height:46px;align-self:center}
+.sav{margin:30px auto 0;max-width:720px;display:flex;align-items:center;justify-content:center;gap:22px;border:2px solid var(--sun);border-radius:18px;padding:14px 24px;background:#0b1233cc;flex-wrap:wrap}
+.sav>i{width:2px;height:44px;background:#ffffff55}
+.sav>div{display:flex;align-items:center;gap:12px}
+.sav span{display:block;font-family:Montserrat;font-weight:700;font-size:17px}
+.sav strong{display:block;font-family:Montserrat;font-weight:800;font-size:clamp(24px,3vw,32px);color:var(--sun);white-space:nowrap;line-height:1.1}
+.sav svg{width:38px;height:38px;color:var(--sun)}
+@media(max-width:700px){.arrow{transform:rotate(90deg)}.sav>i{display:none}.sav{flex-direction:column;gap:12px}.pr{padding:26px 16px}}
+.floor{margin-top:26px;border-radius:20px;background:var(--grad);color:#fff;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:center}
+.fl-t{display:flex;gap:16px;align-items:flex-start}
+.fl-i{flex:none;width:52px;height:52px;border-radius:14px;background:#fff;color:var(--d3);display:grid;place-items:center;font-size:30px;font-weight:800}
+.fl-t b{display:block;font-family:Montserrat;font-size:21px;margin-bottom:4px}
+.fl-t p{color:#e6ebff;font-size:15px}
+.fl-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fl-g div{background:#ffffff1f;border:1px solid #ffffff38;border-radius:14px;padding:12px;text-align:center}
+.fl-g div.on{background:#fff;color:#0b1233}
+.fl-g small{display:block;font-weight:700;font-size:13px;opacity:.85}
+.fl-g strong{display:block;font-family:Montserrat;font-weight:800;font-size:20px;white-space:nowrap;margin:2px 0}
+.fl-g div.on strong{color:#1a7f3c}
+.fl-g span{font-size:13px;opacity:.8}
+@media(max-width:820px){.floor{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.fl-g{gap:6px}.fl-g div{padding:10px 4px}.fl-g strong{font-size:15px}.fl-g small{font-size:12px}.floor{padding:20px 16px}}
+@media(max-width:700px){.bills{grid-template-columns:minmax(0,1fr)}}
+.fat .row{display:grid;grid-template-columns:70px minmax(0,1fr);align-items:center;gap:12px;margin-bottom:10px;font-weight:600;color:var(--soft)}
+.track{height:26px;border-radius:8px;background:light-dark(#e6ebf3,#1b2358);display:flex;overflow:hidden}
+.track i{display:block;height:100%;width:var(--w);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.js .fat:not(.in) .track i{width:0}
+.fat .g,.leg .g{background:#9aa3b8}
+.fat .c,.leg .c{background:var(--sun)}
+.fat .m,.leg .m{background:var(--d3)}
+.leg{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px}
+.leg li{display:flex;align-items:center;gap:8px}
+.leg i{width:14px;height:14px;border-radius:4px;flex:none}
+.leg strong{color:var(--blue)}
+.vsn{font-size:13px;color:var(--soft);margin-top:12px}
+.pr .vsn{color:#c9d3ff}
+@media(max-width:700px){.vsg{grid-template-columns:minmax(0,1fr)}.fat{padding:22px 18px}}
+header .logo{background:#fff;border-radius:14px;padding:8px 12px;display:block;line-height:0}
+header .logo img{height:74px;width:auto;display:block}
+@media(max-width:560px){header .logo img{height:56px}header .logo{padding:6px 10px}}
+@media(max-width:1020px){nav{display:none}.tiles,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.bk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.sim .wrap,.who .wrap,.banks .wrap{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.gal figure{flex-basis:86%}}
+@media(max-width:560px){.tiles{gap:10px}.tile h3{font-size:19px}.tile div{left:14px;bottom:14px}.steps{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}.hero .cta .btn{width:100%}header .btn span{display:none}.person{margin:48px 18px 24px 0}.person .card{position:relative;left:auto;bottom:auto;margin:-28px 0 0 12px;width:88%}.arrows{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .fat .track i,.js .fat .bl i{width:var(--w);transition:none}.slides img{transition:none;transform:none}.float{animation:none}.js .rv{opacity:1;transform:none;transition:none}.tile img{transition:none}}
+.pr2{background:#1b5fae;padding:30px 30px 34px}
+.pr2 .prbg{opacity:1;object-position:center 30%}
+.pr2::before{background:linear-gradient(180deg,#1452a3f2 0%,#2a78c8c4 26%,#2a78c81a 55%,#0b123399 82%,#0b1233e6 100%),radial-gradient(circle at 92% 72%,#ffb34759,transparent 38%)}
+.pr2 .prt{font-weight:600;font-size:clamp(22px,3vw,34px);text-shadow:0 2px 10px #0005;margin-bottom:34px}
+.pr2 .prt em{color:#fff;text-decoration:none;font-weight:800;font-size:1.6em;line-height:1.1;position:relative;display:inline-block;margin-top:2px}
+.pr2 .prt .sw{position:absolute;left:4%;right:0;bottom:-12px;width:92%;height:16px}
+.pr2 .prt{display:flex;flex-direction:column;align-items:center}
+.inv{position:relative;width:100%;background:#fbfcfe;color:#0b1233;border-radius:10px;padding:16px 16px 12px;box-shadow:0 18px 40px #0008;font-size:12px}
+.b1.inv{transform:rotate(-1.5deg)}.b2.inv{transform:rotate(1.2deg)}
+.ih{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.ib{display:flex;align-items:center;gap:6px}
+.ib svg{width:28px;height:28px;color:#ffc21a;background:#0b3d91;border-radius:50%;padding:5px}
+.ib b{font-family:Montserrat;font-size:22px;font-weight:700;color:#0b3d91}
+.it{text-align:right}.it b{display:block;font-size:11px;letter-spacing:.02em}.it small{color:#5b6684;font-size:11px}
+.ic{display:flex;justify-content:space-between;gap:10px;margin:12px 0 10px}
+.ic p{margin:0 0 2px;color:#3a4566;font-size:11.5px}
+.iv{flex:none;background:#ffe27a;border-radius:6px;padding:5px 12px;text-align:center;line-height:1.15;box-shadow:inset 0 0 0 1px #e6c24a}
+.iv small{display:block;font-size:10px;color:#5b4a00}.iv b{display:block;font-size:12px;margin-bottom:3px}
+.itb{width:100%;border-collapse:collapse;font-size:11.5px}
+.itb th{background:#2f6fd0;color:#fff;font-weight:700;text-align:left;padding:5px 8px}
+.itb th:nth-child(n+2),.itb td:nth-child(n+2){text-align:right;white-space:nowrap}
+.itb td{padding:5px 8px;border-bottom:1px solid #e3e8f1}
+.itb td:last-child::before{content:"R$ ";color:#6b7592}.itb tr.e td::before{content:none}
+.pr2 .bt{background:#ffe27a;margin:10px -16px 0;padding:8px 16px}
+.pr2 .bt span{font-size:13px}
+.pr2 .bt strong{font-size:clamp(22px,2.6vw,30px)}
+.bc{height:30px;margin:12px 18% 0;background:repeating-linear-gradient(90deg,#0b1233 0 2px,transparent 2px 4px,#0b1233 4px 5px,transparent 5px 8px,#0b1233 8px 11px,transparent 11px 13px)}
+.inv .il{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%) rotate(-12deg);border:2px solid currentColor;border-radius:8px;padding:4px 12px;font:800 13px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#0b123333;white-space:nowrap;pointer-events:none}
+.pr2 .sav{background:#0b1233d9;border-radius:24px;margin-top:34px}
+.pr2 .vsn{color:#e6ebff}
+@media(max-width:700px){.pr2{padding:24px 14px 26px}.b1.inv,.b2.inv{transform:none}.ic p{font-size:11px}.itb{font-size:11px}.itb th,.itb td{padding:5px 5px}}
+.hero2{align-items:center;padding-top:132px;padding-bottom:120px;min-height:min(100svh,900px)}
+.hero2::after{background:radial-gradient(ellipse 48% 62% at 22% 52%,#06104a8c 0%,#06104a40 55%,#06104a00 100%)}
+.hbg{position:absolute;inset:0;overflow:hidden}.hblur{position:absolute;left:-60px;top:-60px;width:calc(100% + 120px);height:calc(100% + 120px);object-fit:cover;filter:blur(36px) saturate(1.2)}.hph{position:absolute;inset:0}.hph img{width:100%;height:100%;object-fit:cover;object-position:80% 85%;display:block}@media(max-width:700px){.hero2{background:#06104a}.hbg{bottom:auto;height:80%}.hblur{display:none}.hph{width:100%}.hph img{object-position:85% 100%;-webkit-mask-image:none;mask-image:none}.hbg::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:30%;background:linear-gradient(0deg,#06104a,#06104a00)}}
+.hero2 .wrap{max-width:1200px}
+.hero2 .tag{background:#0b156066;border-color:#ffffff4d;backdrop-filter:blur(6px);font-size:16px;padding:8px 18px}
+.hero2 .tag .pin{width:20px;height:20px}
+.hero2 h1{display:flex;flex-direction:column;text-shadow:0 3px 18px #0009;max-width:760px}
+.h1a{font-size:clamp(44px,6.4vw,80px)}@media(min-width:701px){.hero2 h1{border-left:7px solid var(--sun);padding-left:26px;margin-left:-33px}}
+.h1b{font-size:clamp(28px,3.9vw,50px);line-height:1.12}
+.hero2 h1 em{position:relative;display:inline-block;font-size:1.35em;line-height:1;color:var(--sun)}
+.hero2 h1 em svg{position:absolute;left:0;right:0;bottom:-.14em;width:100%;height:.28em}
+.hero2 .sub{max-width:36ch;color:#f1f4ff;text-shadow:0 2px 10px #0009;margin:26px 0 30px}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:620px;margin-bottom:28px}
+.feats div{display:flex;align-items:center;gap:10px;padding:2px 16px;font-weight:700;font-size:15px;line-height:1.25;text-shadow:0 2px 8px #000a}
+.feats div+div{border-left:1px solid #ffffff55}
+.feats div:first-child{padding-left:0}
+.feats svg{flex:none;width:38px;height:38px;color:var(--sun);filter:drop-shadow(0 2px 6px #0008)}
+.cta2{display:grid;gap:12px;max-width:520px}
+.hbtn{display:flex;align-items:center;justify-content:center;gap:14px;border-radius:999px;text-decoration:none;font:800 18px/1.2 Montserrat,sans-serif;padding:16px 28px;min-height:60px}
+.hbtn svg{width:30px;height:30px;flex:none}
+.hwa{background:#16a34a;color:#fff;box-shadow:0 4px 12px #0003;-webkit-font-smoothing:antialiased;text-shadow:none}.hwa:hover{background:#15803d}
+.hwa .chev{width:22px;height:22px;margin-left:auto}
+.hwa span{flex:1}
+.hline{border:2px solid #fff;color:#fff;background:#06104a59;backdrop-filter:blur(4px)}
+.swoosh{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px;z-index:1;pointer-events:none}
+@media(max-width:700px){.hero2{padding-top:112px;padding-bottom:70px;align-items:flex-start;min-height:100svh}
+.hero2::after{background:linear-gradient(180deg,#06104a4d 0%,#06104a14 22%,#06104a00 40%)}
+.hero2 .tag{font-size:14px}.h1b{font-size:clamp(22px,6.6vw,28px)}.h1a{font-size:clamp(38px,11vw,48px)}
+.feats{margin-top:max(150px,22vh);max-width:none;margin-bottom:20px}.feats div{flex-direction:column;text-align:center;padding:0 8px;font-size:13px;gap:6px}.feats div:first-child{padding-left:0}
+.hbtn{font-size:16px;padding:14px 20px;min-height:56px}.swoosh{height:46px}
+.hero2 .sub{margin:18px 0 0}}
+.cities{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}.cities li{display:flex;align-items:center;gap:6px;background:light-dark(#eef3ff,#16205a);color:var(--blue);border-radius:999px;padding:6px 12px;font-weight:600;font-size:14px}.cities li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--grad)}@media(min-width:701px){.cta2{grid-template-columns:auto auto;max-width:none;justify-content:start}.hbtn{font-size:16px;padding:14px 24px;min-height:54px}.hwa .chev{display:none}.hero2 .sub{margin:20px 0 24px}.feats{margin-bottom:24px}}header:not(.solid) nav a{text-shadow:0 1px 8px #0009}@media(min-width:701px){.hero2{min-height:0;padding-top:118px;padding-bottom:84px}.hero2 .tag{margin-bottom:14px;font-size:15px;padding:6px 16px}.h1a{font-size:clamp(38px,4.4vw,62px)}.h1b{font-size:clamp(24px,2.7vw,38px)}.hero2 .sub{font-size:17px;margin:14px 0 18px}.feats{margin-bottom:18px}.feats svg{width:32px;height:32px}.feats div{font-size:14px}.hbtn{min-height:50px;padding:12px 22px;font-size:15px}.hph img{object-position:100% 60%}.swoosh{height:60px}}@media(max-width:560px){.tiles{grid-template-columns:1fr}.tile{aspect-ratio:16/9}.tile h3{font-size:17px;line-height:1.15}.tile span{font-size:13px}}.gscore{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e3e8f5;border-radius:999px;padding:10px 18px;box-shadow:0 6px 18px #0a14501a}.gscore b{font-size:22px;color:var(--deep)}.gscore small{color:#5a6485;font-weight:600}.st{color:#f5b400;letter-spacing:2px;font-size:18px}.rvws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.rvw{margin:0;background:#fff;border:1px solid #e3e8f5;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 24px #0a14500f}.rvw blockquote{margin:0;font-size:16px;line-height:1.55;color:#24304f;flex:1}.rvw figcaption{display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:center}.rvw .av{grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:800}.rvw b{font-size:15px;color:var(--deep)}.rvw small{color:#6b7594;font-size:13px}@media(max-width:1020px){.rvws{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.rvws{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:4px 20px 12px;scroll-padding-left:20px}.rvw{flex:0 0 84%;scroll-snap-align:start}#avaliacoes .head{flex-wrap:wrap;gap:12px}}.how{background:radial-gradient(ellipse 70% 90% at 50% 0%,#1d2a8a 0%,#070d4a 55%,#050a3d 100%);color:#fff}.how h2{color:#fff}.how .kick{color:#8fd0ff}.tl{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:10px 0 0}.tl.rv{opacity:1;transform:none}.tl::before,.tl::after{content:"";position:absolute;left:10%;right:10%;top:41px;height:4px;border-radius:4px;background:#ffffff1f}.tl::after{background:linear-gradient(90deg,#8fe0fe,#1d8fe8,#ffc21a);transform:scaleX(0);transform-origin:left;transition:transform 1.8s cubic-bezier(.4,.1,.2,1) .2s}.tl.in::after{transform:scaleX(1)}.tl li{position:relative;z-index:1;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}.tl li:nth-of-type(2){transition-delay:.25s}.tl li:nth-of-type(3){transition-delay:.5s}.tl li:nth-of-type(4){transition-delay:.75s}.tl li:nth-of-type(5){transition-delay:1s}.tdot{position:relative;width:86px;height:86px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:#fff;box-shadow:0 0 0 8px #ffffff14,0 14px 34px #1d8fe855;margin-bottom:12px}.tdot svg{width:38px;height:38px}.tdot em{position:absolute;top:-4px;right:-4px;width:30px;height:30px;border-radius:50%;background:var(--sun);color:#050a3d;font:800 15px/30px Montserrat,sans-serif;font-style:normal;text-align:center;box-shadow:0 4px 10px #0006}.tl b{font-family:Montserrat;font-size:18px;color:#fff;line-height:1.2}.tl span{color:#c9d3f5;font-size:15px;line-height:1.45;max-width:220px}@media(max-width:900px){.tl{grid-template-columns:1fr;gap:26px;padding-left:4px}.tl::before,.tl::after{left:45px;right:auto;top:40px;bottom:40px;width:4px;height:auto}.tl::after{transform:scaleY(0);transform-origin:top;background:linear-gradient(180deg,#8fe0fe,#1d8fe8,#ffc21a)}.tl.in::after{transform:scaleY(1)}.tl li{display:grid;grid-template-columns:86px 1fr;column-gap:18px;text-align:left;align-items:center;justify-items:start}.tdot{grid-row:span 2;margin:0}.tl b{align-self:end}.tl span{align-self:start;max-width:none}}@media(prefers-reduced-motion:reduce){.tl::after{transform:none!important;transition:none}}</style>
 </head>
 <body>
-<header><div class="wrap">
-<a href="#inicio" aria-label="GKOL Energia Solar, início"><img src="img/logo-gkol.jpg" alt="GKOL Soluções em Energia Solar" width="417" height="172"></a>
-<nav aria-label="Menu"><a href="#solucoes">Soluções</a><a href="#como-funciona">Como funciona</a><a href="#financiamento">Financiamento</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a></nav>
-<a class="btn wa" href="https://wa.me/5548996215791?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>Orçamento grátis</span></a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<header id="hdr"><div class="wrap">
+<a class="logo" href="#inicio" aria-label="GKOL Energia Solar, início"><img src="img/logo-gkol.webp" alt="GKOL Soluções em Energia Solar" width="600" height="241"></a>
+<nav aria-label="Menu"><a href="#solucoes">Soluções</a><a href="#obras">Obras</a><a href="#simulador">Simulador</a><a href="#financiamento">Financiamento</a><a href="#equipe">Equipe</a></nav>
+<a class="btn wa" href="https://wa.me/5548996215791?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Orçamento grátis</span></a>
 </div></header>
 
 <main id="inicio">
-<section class="hero band"><div class="wrap">
-<div>
-<span class="tag">Tijucas e região · desde 2017</span>
-<h1>Sua conta de luz pode cair até 90%.</h1>
-<p class="lead">A GKOL projeta, instala e homologa o seu sistema de energia solar do começo ao fim. Mande uma foto da sua conta de luz pelo WhatsApp e receba um orçamento sem compromisso.</p>
-<ul class="ticks"><li>Garantia de até 30 anos</li><li>Homologação sem custo</li><li>Frete grátis</li></ul>
-<div class="cta">
-<a class="btn wa" href="https://wa.me/5548996215791?text=Ol%C3%A1%2C%20vou%20enviar%20a%20foto%20da%20minha%20conta%20de%20luz%20para%20um%20or%C3%A7amento." target="_blank" rel="noopener">Enviar minha conta no WhatsApp</a>
-<a class="btn ghost" href="#simulador">Simular minha economia</a>
+<section class="hero hero2 band">
+<div class="hbg"><picture class="hph"><source media="(max-width:700px)" srcset="img/capa/capa-mar-mobile.webp"><img src="img/capa/capa-mar-wide.webp" alt="Painéis solares em um telhado com vista para o mar ao pôr do sol" fetchpriority="high"></picture></div>
+<div class="wrap">
+<span class="tag"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="#ffc21a"/><circle cx="12" cy="10" r="2.6" fill="#0b1560"/></svg>Tijucas e região · desde 2017</span>
+<h1><span class="h1a">Energia Solar</span><span class="h1b">para você economizar</span><span class="h1b">até <em>90%<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14C60 4 140 3 196 9" fill="none" stroke="#ffc21a" stroke-width="5" stroke-linecap="round"/><path d="M30 18C80 12 130 12 170 14" fill="none" stroke="#ffc21a" stroke-width="2.5" stroke-linecap="round"/></svg></em> na conta de luz.</span></h1>
+<p class="sub">Projeto, instalação e homologação com segurança, qualidade e suporte da GKOL.</p>
+<div class="feats">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.3 12.2 2.6 2.6 5-5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Equipamentos certificados INMETRO</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7.5 12 12l9-4.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Homologação</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m9 15 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Financiamento facilitado</span></div>
+</div>
+<div class="cta2">
+<a class="hbtn hwa" href="https://wa.me/5548996215791?text=Ol%C3%A1%2C%20quero%20falar%20com%20um%20especialista%20em%20energia%20solar." target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Falar com um especialista no WhatsApp</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="hbtn hline" href="#simulador"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="8" y="5.5" width="8" height="3.5" rx=".8" fill="currentColor"/><g fill="currentColor"><circle cx="9" cy="12.5" r="1.1"/><circle cx="12" cy="12.5" r="1.1"/><circle cx="15" cy="12.5" r="1.1"/><circle cx="9" cy="16" r="1.1"/><circle cx="12" cy="16" r="1.1"/><circle cx="15" cy="16" r="1.1"/></g></svg><span>Simular minha economia</span></a>
 </div>
 </div>
-<div class="scene">
-<svg viewBox="0 0 460 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Casa com painéis solares no telhado sob o sol">
-<defs><linearGradient id="pv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f4fd8"/><stop offset="1" stop-color="#00009f"/></linearGradient>
-<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3eef8"/></linearGradient></defs>
-<g transform="translate(360 80)"><g id="rays" style="animation:spin 40s linear infinite;transform-origin:0 0">
-<g fill="#ffc21a" opacity=".55">
-<path d="M-6 -78h12l-6 22z"/><path d="M-6 -78h12l-6 22z" transform="rotate(45)"/><path d="M-6 -78h12l-6 22z" transform="rotate(90)"/><path d="M-6 -78h12l-6 22z" transform="rotate(135)"/><path d="M-6 -78h12l-6 22z" transform="rotate(180)"/><path d="M-6 -78h12l-6 22z" transform="rotate(225)"/><path d="M-6 -78h12l-6 22z" transform="rotate(270)"/><path d="M-6 -78h12l-6 22z" transform="rotate(315)"/></g></g>
-<circle r="46" fill="#ffc21a"/><circle r="46" fill="#ffe27a" opacity=".5" transform="translate(-10 -10) scale(.6)"/></g>
-<ellipse cx="80" cy="70" rx="46" ry="16" fill="#fff" opacity=".9"/><ellipse cx="108" cy="62" rx="30" ry="14" fill="#fff" opacity=".9"/>
-<path d="M0 340 Q120 300 240 330 T460 320 V400 H0Z" fill="#9fd88a"/>
-<path d="M0 360 Q150 335 300 355 T460 350 V400 H0Z" fill="#6fbf5f"/>
-<rect x="120" y="215" width="240" height="135" fill="url(#wall)"/>
-<rect x="320" y="215" width="40" height="135" fill="#c9dcee"/>
-<polygon points="96,224 140,138 340,138 384,224" fill="#0071c6"/>
-<polygon points="140,138 340,138 344,146 136,146" fill="#005a9e"/>
-<polygon points="150.1,152 182.9,152 174.7,180 136.5,180" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<polygon points="186.9,152 219.6,152 216.9,180 178.7,180" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<polygon points="223.6,152 256.4,152 259.1,180 220.9,180" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<polygon points="260.4,152 293.1,152 301.3,180 263.1,180" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<polygon points="297.1,152 329.9,152 343.5,180 305.3,180" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<line x1="141.3" y1="166.0" x2="338.7" y2="166.0" stroke="#8fe0fe" stroke-width=".8" opacity=".7"/>
-<polygon points="134.5,184 173.5,184 165.3,212 120.9,212" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<polygon points="177.5,184 216.5,184 213.8,212 169.3,212" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<polygon points="220.5,184 259.5,184 262.2,212 217.8,212" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<polygon points="263.5,184 302.5,184 310.7,212 266.2,212" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<polygon points="306.5,184 345.5,184 359.1,212 314.7,212" fill="url(#pv)" stroke="#8fe0fe" stroke-width="1"/>
-<line x1="125.7" y1="198.0" x2="354.3" y2="198.0" stroke="#8fe0fe" stroke-width=".8" opacity=".7"/>
-<polygon points="125,182 150,152 170,152 145,182" fill="#fff" opacity=".18"/>
-<rect x="216" y="275" width="46" height="75" rx="4" fill="#00009f"/>
-<circle cx="254" cy="314" r="3" fill="#ffc21a"/>
-<rect x="146" y="250" width="48" height="40" rx="4" fill="#8fe0fe"/><path d="M170 250v40M146 270h48" stroke="#fff" stroke-width="3"/>
-<rect x="282" y="250" width="30" height="40" rx="4" fill="#8fe0fe"/>
-<g stroke="#ffc21a" stroke-width="3" stroke-linecap="round" fill="none" opacity=".9"><path d="M322 120 l-18 22"/><path d="M300 98 l-30 30"/></g>
-</svg>
-<div class="bill" aria-label="Exemplo de conta de luz">Exemplo de conta mensal<br><s>R$ 780</s><b>R$ 78</b><span class="eco">90% de economia</span></div>
+<svg class="swoosh" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120C420 118 980 96 1440 8V120Z" fill="var(--bg)"/><path d="M380 118C820 104 1160 70 1440 6" fill="none" stroke="#ffc21a" stroke-width="7"/></svg>
+</section>
+
+
+
+
+<section class="band vs" aria-label="O que muda"><div class="wrap">
+<div class="head rv"><div><div class="kick"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>O que muda</div><h2>Hoje você <em>aluga</em> energia. Com a GKOL, você produz a sua.</h2>
+<p class="vsl">A conta sobe todo mês e o dinheiro vai embora. Com energia solar, seu telhado vira uma pequena usina: a geração abate a conta, e o que sobra vira crédito para os meses de pouco sol.</p></div></div>
+<div class="vsg">
+<div class="vc old rv"><small>Sem solar</small><h3>Reajustes, bandeiras tarifárias e impostos na conta todos os meses</h3></div>
+<div class="vc new rv"><small>Com a GKOL</small><h3>Conta reduzida a uma taxa mínima e um sistema que é seu por décadas</h3></div>
+</div>
+<div class="fat pr pr2 rv" id="fat"><img class="prbg" src="img/obras/complexo-telhado-ceramico.webp" alt="" loading="lazy">
+<h3 class="prt">Veja na prática a economia com <em>Energia Solar<svg class="sw" viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16C80 6 200 4 296 10" fill="none" stroke="#ffc21a" stroke-width="6" stroke-linecap="round"/></svg></em></h3>
+<div class="bills">
+<div class="bw"><span class="badge red"><b>ANTES</b>Sem energia solar</span>
+<div class="inv b1"><div class="ih"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="currentColor"/></svg><b>Celesc</b></div><div class="it"><b>FATURA DE ENERGIA ELÉTRICA</b><small>Conta de luz · exemplo</small></div></div>
+<div class="ic"><div><p><b>Cliente:</b> CLIENTE RESIDENCIAL</p><p><b>Classe:</b> Residencial</p><p><b>Fornecimento:</b> Trifásico</p></div><div class="iv"><small>Vencimento</small><b>Mensal</b><small>Referência</small><b>Exemplo</b></div></div>
+<table class="itb"><thead><tr><th>Descrição</th><th>Qtd.</th><th>Valor (R$)</th></tr></thead><tbody>
+<tr><td>Consumo de energia elétrica (kWh)</td><td>650</td><td>560,00</td></tr>
+<tr><td>Adicional bandeira tarifária</td><td>-</td><td>25,00</td></tr>
+<tr><td>Tributos (PIS/COFINS)</td><td>-</td><td>30,00</td></tr>
+<tr><td>ICMS</td><td>-</td><td>85,00</td></tr></tbody></table>
+<div class="bt"><span>TOTAL A PAGAR</span><strong>R$ 700,00<svg class="ring" viewBox="0 0 200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M30 12C80 2 170 4 190 26c14 18-20 36-90 38C40 66 6 52 10 32 13 18 40 9 70 8" fill="none" stroke="#e53935" stroke-width="4" stroke-linecap="round"/></svg></strong></div>
+<div class="bc" aria-hidden="true"></div></div></div>
+<svg class="arrow" viewBox="0 0 80 50" aria-hidden="true"><path d="M6 40C24 10 50 8 66 22" fill="none" stroke="#2ecc71" stroke-width="7" stroke-linecap="round"/><path d="M58 10l14 14-19 5z" fill="#2ecc71"/></svg>
+<div class="bw"><span class="badge green"><b>DEPOIS</b>Com energia solar</span>
+<div class="inv b2"><div class="ih"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="currentColor"/></svg><b>Celesc</b></div><div class="it"><b>FATURA DE ENERGIA ELÉTRICA</b><small>Conta de luz · exemplo</small></div></div>
+<div class="ic"><div><p><b>Cliente:</b> CLIENTE RESIDENCIAL</p><p><b>Classe:</b> Residencial</p><p><b>Fornecimento:</b> Trifásico</p></div><div class="iv"><small>Vencimento</small><b>Mensal</b><small>Referência</small><b>Exemplo</b></div></div>
+<table class="itb"><thead><tr><th>Descrição</th><th>Qtd.</th><th>Valor (R$)</th></tr></thead><tbody>
+<tr><td>Custo de disponibilidade (100 kWh)</td><td>100</td><td>75,98</td></tr>
+<tr><td>ICMS</td><td>-</td><td>10,36</td></tr>
+<tr class="e"><td>&nbsp;</td><td></td><td></td></tr>
+<tr class="e"><td>&nbsp;</td><td></td><td></td></tr></tbody></table>
+<div class="bt"><span>TOTAL A PAGAR</span><strong>R$ 86,34<svg class="ring" viewBox="0 0 200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M30 12C80 2 170 4 190 26c14 18-20 36-90 38C40 66 6 52 10 32 13 18 40 9 70 8" fill="none" stroke="#2ecc71" stroke-width="4" stroke-linecap="round"/></svg></strong></div>
+<div class="bc" aria-hidden="true"></div></div></div>
+</div>
+<div class="sav"><div><span>Economia mensal:</span><strong>R$ 613,66</strong></div><i aria-hidden="true"></i><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><span>Economia anual:</span><strong>R$ 7.363,92</strong></div></div></div>
+<div class="floor"><div class="fl-t"><span class="fl-i" aria-hidden="true">↧</span><div><b>Sua conta lá embaixo, no mínimo possível</b><p>Com um sistema GKOL bem dimensionado, a energia que você usa vem do sol e você paga só a taxa mínima da Celesc para o seu tipo de ligação.</p></div></div>
+<div class="fl-g"><div><small>Monofásica</small><strong>R$ 25,90</strong><span>30 kWh</span></div><div><small>Bifásica</small><strong>R$ 43,17</strong><span>50 kWh</span></div><div class="on"><small>Trifásica</small><strong>R$ 86,34</strong><span>100 kWh</span></div></div></div>
+<p class="vsn prn">Valores simulados, mas bem próximos do que os nossos clientes pagam hoje. Taxas mínimas da Celesc com ICMS, tarifas vigentes de 22/08/2026 a 21/08/2027 (Resolução Homologatória ANEEL nº 3.602/2026). A economia real depende do consumo, telhado, tarifa e condições climáticas.</p></div>
+</div></section>
+<section class="band" id="solucoes" style="padding-top:0"><div class="wrap">
+<div class="head rv"><div><div class="kick"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Soluções</div><h2>Energia solar para todo tipo de projeto</h2></div></div>
+<div class="tiles">
+<a class="tile rv" href="https://wa.me/5548996215791?text=Quero%20energia%20solar%20para%20minha%20casa." target="_blank" rel="noopener"><img src="img/tipos/casa-alto-padrao.webp" alt="" loading="lazy"><div><h3>Residenciais</h3><span>Pedir orçamento →</span></div></a>
+<a class="tile rv" href="https://wa.me/5548996215791?text=Quero%20energia%20solar%20para%20pr%C3%A9dio%20ou%20condom%C3%ADnio." target="_blank" rel="noopener"><img src="img/tipos/predio-mar.webp" alt="" loading="lazy"><div><h3>Prédios e condomínios</h3><span>Pedir orçamento →</span></div></a>
+<a class="tile rv" href="https://wa.me/5548996215791?text=Quero%20energia%20solar%20para%20minha%20empresa." target="_blank" rel="noopener"><img src="img/tipos/industria.webp" alt="" loading="lazy"><div><h3>Comércio e indústria</h3><span>Pedir orçamento →</span></div></a>
+<a class="tile rv" href="https://wa.me/5548996215791?text=Quero%20energia%20solar%20para%20meu%20s%C3%ADtio%20ou%20propriedade%20rural." target="_blank" rel="noopener"><img src="img/tipos/sitio-lago.webp" alt="" loading="lazy"><div><h3>Sítios e propriedades rurais</h3><span>Pedir orçamento →</span></div></a>
+<a class="tile rv" href="https://wa.me/5548996215791?text=Quero%20um%20estacionamento%20com%20energia%20solar%20(carport)." target="_blank" rel="noopener"><img src="img/tipos/estacionamento.webp" alt="" loading="lazy" style="object-position:50% 60%"><div><h3>Estacionamentos (carport solar)</h3><span>Pedir orçamento →</span></div></a>
+<a class="tile rv" href="https://wa.me/5548996215791?text=Quero%20uma%20usina%20solar%20de%20solo." target="_blank" rel="noopener"><img src="img/tipos/usina-solo.webp" alt="" loading="lazy" style="object-position:50% 50%"><div><h3>Usinas de solo</h3><span>Pedir orçamento →</span></div></a>
 </div>
 </div></section>
 
-<section class="calc band" id="simulador"><div class="wrap">
-<div>
-<h2>Simule sua economia em segundos</h2>
-<p class="lead">Responda três perguntas rápidas e veja uma estimativa de quantos painéis você precisa e quanto pode economizar. Depois, mande o resultado direto para a nossa equipe no WhatsApp.</p>
-<p class="note">Estimativa aproximada, considerando a tarifa média e o sol de Tijucas/SC. O valor exato sai na visita técnica, sem custo.</p>
-</div>
-<form class="form" id="f">
-<div><label for="conta">Quanto vem a sua conta de luz por mês?</label><div class="val" id="contaV">R$ 600</div><input type="range" id="conta" min="150" max="5000" step="50" value="600" aria-describedby="contaV"></div>
-<div><label id="tL">Tipo de imóvel</label><div class="opts" role="group" aria-labelledby="tL" data-k="tipo"><button type="button" aria-pressed="true">Casa</button><button type="button" aria-pressed="false">Comércio</button><button type="button" aria-pressed="false">Indústria</button><button type="button" aria-pressed="false">Rural</button></div></div>
-<div><label id="cL">Cidade</label><div class="opts" role="group" aria-labelledby="cL" data-k="cidade"><button type="button" aria-pressed="true">Tijucas</button><button type="button" aria-pressed="false">Região</button><button type="button" aria-pressed="false">Outra</button></div></div>
-<div class="result" aria-live="polite"><div><b id="rEco">R$ 510</b><span>de economia por mês</span></div><div><b id="rAno">R$ 6.120</b><span>de economia por ano</span></div><div><b id="rPan">10</b><span>painéis aproximados</span></div></div>
-<a class="btn wa" id="send" href="#" target="_blank" rel="noopener">Enviar resultado no WhatsApp</a>
-</form>
-</div></section>
-
-<section class="band" id="solucoes"><div class="wrap">
-<div class="sec-head"><h2>Energia solar para cada tipo de cliente</h2><p class="lead">Do telhado de casa à usina, a GKOL cuida de todo o projeto para você só acompanhar a conta baixar.</p></div>
-<div class="grid4">
-<div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11 12 4l9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3>Residencial</h3><p>Sistema sob medida para o consumo da sua família, com instalação limpa e homologação inclusa.</p><a href="https://wa.me/5548996215791?text=Quero%20um%20or%C3%A7amento%20residencial." target="_blank" rel="noopener">Pedir orçamento</a></div>
-<div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 9h18l-2-5H5z"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg></div><h3>Comercial</h3><p>Reduza um dos maiores custos fixos do seu negócio e invista a economia onde importa.</p><a href="https://wa.me/5548996215791?text=Quero%20um%20or%C3%A7amento%20comercial." target="_blank" rel="noopener">Pedir orçamento</a></div>
-<div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 20V10l6 4v-4l6 4V4h6v16z"/></svg></div><h3>Industrial</h3><p>Projetos de maior porte com engenharia dedicada, para indústrias com alto consumo.</p><a href="https://wa.me/5548996215791?text=Quero%20um%20or%C3%A7amento%20industrial." target="_blank" rel="noopener">Pedir orçamento</a></div>
-<div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="6" r="3"/><path d="M4 21l3-9h10l3 9z"/><path d="M8 16.5h8"/></svg></div><h3>Usinas e consultoria</h3><p>Usinas de geração e consultoria em eficiência energética e engenharia elétrica.</p><a href="https://wa.me/5548996215791?text=Quero%20falar%20sobre%20usinas%20e%20consultoria." target="_blank" rel="noopener">Falar com a equipe</a></div>
+<section class="band" id="obras" style="background:var(--panel)"><div class="wrap">
+<div class="head rv"><div><div class="kick"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Obras entregues</div><h2>Veja o que a GKOL já instalou</h2></div>
+<div class="arrows"><button type="button" id="prev" aria-label="Foto anterior">←</button><button type="button" id="next" aria-label="Próxima foto">→</button></div></div>
+<div class="gal" id="gal" tabindex="0" aria-label="Galeria de obras">
+<figure><img src="img/obras/complexo-vista-aerea-900.webp" alt="Vista aérea de edificações com painéis solares" loading="lazy"><figcaption>Institucional</figcaption></figure>
+<figure><img src="img/obras/residencia-quadra-900.webp" alt="Residência com painéis solares" loading="lazy"><figcaption>Residência</figcaption></figure>
+<figure><img src="img/obras/cobertura-comercial-900.webp" alt="Cobertura comercial com painéis solares" loading="lazy"><figcaption>Cobertura comercial</figcaption></figure>
+<figure><img src="img/obras/arena-feras-900.webp" alt="Arena esportiva com painéis formando a palavra FERAS" loading="lazy"><figcaption>Arena esportiva</figcaption></figure>
+<figure><img src="img/obras/edificio-beira-mar-900.webp" alt="Edifício à beira-mar com painéis solares" loading="lazy"><figcaption>Edifício à beira-mar</figcaption></figure>
+<figure><img src="img/obras/galpao-comercial-900.webp" alt="Galpão comercial com painéis solares" loading="lazy"><figcaption>Galpão comercial</figcaption></figure>
+<figure><img src="img/obras/complexo-telhado-ceramico-900.webp" alt="Edificação com telhado cerâmico e painéis solares" loading="lazy"></figure>
+<figure><img src="img/obras/galpao-vista-aerea-900.webp" alt="Vista aérea de galpão com painéis solares" loading="lazy"><figcaption>Galpão, vista aérea</figcaption></figure>
 </div>
 </div></section>
 
-<section class="band" id="como-funciona" style="padding-top:0"><div class="wrap">
-<div class="sec-head"><h2>Como funciona</h2><p class="lead">Cinco etapas, e a GKOL cuida de todas elas.</p></div>
-<ol class="steps">
-<li><h3>Conta e conversa</h3><p>Você manda a foto da conta de luz e conta o que precisa.</p></li>
-<li><h3>Visita técnica</h3><p>Avaliamos o telhado, a sombra e a parte elétrica do imóvel.</p></li>
-<li><h3>Proposta sob medida</h3><p>Você recebe o projeto com valores, economia e opções de pagamento.</p></li>
-<li><h3>Instalação e homologação</h3><p>Instalamos e cuidamos de toda a burocracia com a distribuidora.</p></li>
-<li><h3>Sistema funcionando</h3><p>Você acompanha a geração pelo aplicativo de monitoramento.</p></li>
+<section class="band" id="avaliacoes"><div class="wrap">
+<div class="head rv"><div><div class="kick"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Avaliações</div><h2>Quem instalou, recomenda</h2></div>
+<div class="gscore"><b>5,0</b><span class="st">★★★★★</span><small>no Google</small></div></div>
+<div class="rvws">
+<figure class="rvw rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Excelente equipe, super ágil e atenta com a minha casa. Hoje estou economizando muito de energia graças ao serviço deles.”</blockquote><figcaption><span class="av">D</span><b>Denis Roberto S.</b><small>Avaliação no Google · nov. 2025</small></figcaption></figure>
+<figure class="rvw rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Boa qualidade, engenheiro fez projeto e acompanhou a obra, acabamento e geração dentro do previsto. Recomendo”</blockquote><figcaption><span class="av">D</span><b>Daniel · Rede Fitland</b><small>Avaliação no Google · nov. 2025</small></figcaption></figure>
+<figure class="rvw rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Profissionais de alta qualidade, desde o atendimento, desenvolvimento do projeto e da equipe de instalação. Vale a pena o investimento.”</blockquote><figcaption><span class="av">V</span><b>Vinicius M.</b><small>Avaliação no Google · nov. 2025</small></figcaption></figure>
+<figure class="rvw rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Super recomendo! Tanto no pré, como na execução e no pós. Tudo perfeito”</blockquote><figcaption><span class="av">R</span><b>Rafael F.</b><small>Avaliação no Google · nov. 2025</small></figcaption></figure>
+<figure class="rvw rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Serviço de altíssima qualidade! Equipe muito competente, atendimento rápido e soluções eficientes em energia solar. Recomendo!!!”</blockquote><figcaption><span class="av">L</span><b>Locatto Locação de Imóveis</b><small>Avaliação no Google · nov. 2025</small></figcaption></figure>
+<figure class="rvw rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Profissionais sérios, cumprem o que prometem. Deu tudo certo”</blockquote><figcaption><span class="av">J</span><b>João Luiz · Ethos Sol. Contábeis</b><small>Avaliação no Google · nov. 2025</small></figcaption></figure>
+</div>
+</div></section>
+
+<section class="how band" id="como-funciona"><div class="wrap">
+<div class="head rv" style="justify-content:center;text-align:center"><div><div class="kick" style="justify-content:center"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Como funciona</div><h2>Do orçamento à economia, em 5 passos</h2></div></div>
+<ol class="tl rv" aria-label="Etapas">
+<li class="rv"><div class="tdot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><em>1</em></div><b>Mande sua conta</b><span>Pelo WhatsApp, uma foto basta.</span></li>
+<li class="rv"><div class="tdot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="m9.5 15 2 2 3.5-4"/></svg><em>2</em></div><b>Visita técnica</b><span>Avaliamos seu telhado, sem custo.</span></li>
+<li class="rv"><div class="tdot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v3H9z"/><path d="M7 4.5H5.5A1.5 1.5 0 0 0 4 6v14a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 20V6a1.5 1.5 0 0 0-1.5-1.5H17"/><path d="M8 11h8M8 15h5"/></svg><em>3</em></div><b>Projeto sob medida</b><span>Dimensionado pelo engenheiro para o seu consumo.</span></li>
+<li class="rv"><div class="tdot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="10" rx="1.5" transform="skewX(-12) translate(2 0)"/><path d="M8 9.5 7 19M13 9.5 12 19M4 14h16"/><path d="M12 2v3M5.5 4.5l2 2M18.5 4.5l-2 2"/></svg><em>4</em></div><b>Instalação e homologação</b><span>Montamos o sistema e cuidamos da homologação.</span></li>
+<li class="rv"><div class="tdot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M9 15l2-3 2 2 2-4"/><path d="M11 19h2"/></svg><em>5</em></div><b>Economia no app</b><span>Acompanhe a geração pelo celular.</span></li>
 </ol>
 </div></section>
 
-<section class="why band"><div class="wrap">
-<div class="sec-head"><h2>Por que escolher a GKOL</h2></div>
-<ul>
-<li><b>Atendimento completo</b>Projeto, instalação, homologação e manutenção com a mesma equipe.</li>
-<li><b>Garantia de até 30 anos</b>Módulos e inversores certificados pelo INMETRO.</li>
-<li><b>Homologação sem custo</b>Toda a documentação com a distribuidora por nossa conta.</li>
-<li><b>App de monitoramento</b>Veja quanto o seu sistema gera, direto no celular.</li>
-<li><b>Financiamento facilitado</b>Parceria com cooperativas e parcelamento no cartão.</li>
-<li><b>Imagens aéreas</b>Registro do seu projeto pronto, visto de cima.</li>
-<li><b>Equipe qualificada</b>Engenharia elétrica e instaladores treinados.</li>
-<li><b>Frete grátis</b>Os equipamentos chegam até você sem custo extra.</li>
-</ul>
+<section class="sim band" id="simulador"><div class="wrap">
+<div class="rv"><div class="kick"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Simulador</div><h2>Quanto você economiza por ano?</h2>
+<div class="big" id="rAno" aria-live="polite">R$ 6.120</div>
+<div class="mini"><div><b id="rEco">R$ 510</b><span>por mês</span></div><div><b id="rPan">11</b><span>painéis aprox.</span></div></div></div>
+<div class="box rv">
+<label for="conta">Sua conta de luz por mês <output id="contaV">R$ 600</output></label>
+<input type="range" id="conta" min="150" max="5000" step="50" value="600">
+<a class="btn sun" id="send" href="#" target="_blank" rel="noopener" style="width:100%;margin-top:18px">Quero essa economia</a>
+<p class="note">Estimativa aproximada para Tijucas/SC. O valor exato sai na visita técnica, sem custo.</p>
+</div>
 </div></section>
 
-<section class="fin band" id="financiamento"><div class="wrap">
-<div><h2>Financie e pague com a própria economia</h2><p class="lead">Trabalhamos com cooperativas e financeiras parceiras e também parcelamos no cartão. Em muitos casos, a parcela fica parecida com o valor que você já paga de luz.</p></div>
-<div class="chips"><span>Sicredi</span><span>Sicoob</span><span>Viacredi</span><span>Unicred</span><span>Cecred</span><span>BV Financeira</span><span>Cartão de crédito</span></div>
+<section class="banks band" id="financiamento"><div class="wrap">
+<div class="rv"><div class="kick"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Financiamento</div><h2>Pague com a própria economia</h2>
+<p style="color:var(--soft);font-size:18px;margin-top:14px">Escolha o banco ou a cooperativa de sua preferência. A GKOL também tem condições de pagamento e ajuda você com a simulação.</p></div>
+<ul class="blist rv"><li><span class="lg"><img src="img/bancos/sicoob.webp" alt="Logo Sicoob" loading="lazy" width="300" height="300"></span><div><b>Sicoob</b><span>Crédito para pessoas, empresas e produtores rurais cooperados.</span></div></li><li><span class="lg"><img src="img/bancos/sicredi.webp" alt="Logo Sicredi" loading="lazy" width="300" height="300"></span><div><b>Sicredi</b><span>Cooperativa com forte atuação regional e no agronegócio.</span></div></li><li><span class="lg"><img src="img/bancos/unicred.webp" alt="Logo Unicred" loading="lazy" width="300" height="300"></span><div><b>Unicred</b><span>Cooperativa com crédito para profissionais e empresas.</span></div></li><li><span class="lg"><img src="img/bancos/cresol.webp" alt="Logo Cresol" loading="lazy" width="300" height="300"></span><div><b>Cresol</b><span>Cooperativa com linhas para o campo e a agricultura familiar.</span></div></li><li><span class="lg"><img src="img/bancos/caixa.webp" alt="Logo Caixa" loading="lazy" width="300" height="300"></span><div><b>Caixa</b><span>Linhas de crédito para quem quer energia solar em casa.</span></div></li><li><span class="lg"><img src="img/bancos/bb.webp" alt="Logo Banco do Brasil" loading="lazy" width="300" height="300"></span><div><b>Banco do Brasil</b><span>Crédito para pessoas, empresas e produtores rurais.</span></div></li><li><span class="lg"><img src="img/bancos/bradesco.webp" alt="Logo Bradesco" loading="lazy" width="300" height="300"></span><div><b>Bradesco</b><span>Financiamento para residências e empresas.</span></div></li><li><span class="lg"><img src="img/bancos/santander.webp" alt="Logo Santander" loading="lazy" width="300" height="300"></span><div><b>Santander</b><span>Alternativa para projetos residenciais e comerciais.</span></div></li><li><span class="lg"><img src="img/bancos/bv.webp" alt="Logo BV" loading="lazy" width="300" height="300"></span><div><b>BV</b><span>Financiamento de energia solar para pessoas e empresas.</span></div></li></ul>
 </div></section>
 
-<section class="about band" id="sobre" style="background:var(--panel)"><div class="wrap">
-<div><h2>Sobre a GKOL</h2>
-<p class="lead">Desde 2017, a GKOL Soluções em Energia Solar leva energia limpa para casas, comércios e indústrias de Tijucas e região. Aqui você fala direto com a nossa equipe pelo WhatsApp, sem atendimento robotizado.</p>
-<p>Nossa missão é oferecer soluções personalizadas em energia solar e eficiência energética, com qualidade, transparência e acompanhamento do início ao fim.</p></div>
-<div><h3>Nossos valores</h3><div class="values"><div>Sustentabilidade</div><div>Trabalho em equipe</div><div>Inovação e tecnologia</div><div>Atendimento individual</div></div></div>
+<section class="who band" id="equipe"><div class="wrap">
+<div class="rv"><div class="kick"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Quem é a GKOL</div>
+<p class="lead">A GKOL é uma empresa de Tijucas especializada em energia solar, atuando desde 2017. Atendemos residências, comércios, condomínios e propriedades rurais em Tijucas e região, além de outras cidades catarinenses. Também desenvolvemos projetos exclusivos para elevadores, para que continuem funcionando mesmo quando falta luz.</p>
+<p class="lead" style="margin-top:14px">Cuidamos de tudo: projeto, instalação e homologação. Seu projeto é conduzido pelo engenheiro Gabriel Antunes do Nascimento e sua equipe.</p>
+<ul class="cities" aria-label="Algumas cidades atendidas"><li>Tijucas</li><li>Anitápolis</li><li>Balneário Camboriú</li><li>Biguaçu</li><li>Bombinhas</li><li>Camboriú</li><li>Canelinha</li><li>Florianópolis</li><li>Itapema</li><li>Joinville</li><li>Nova Trento</li><li>Porto Belo</li><li>São João Batista</li><li>Urubici</li><li>e outras cidades</li></ul></div>
+<div class="person rv"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><img src="img/gabriel.webp" alt="Gabriel Antunes do Nascimento, da GKOL Energia Solar" width="800" height="960" loading="lazy"><div class="card"><b>Gabriel Antunes do Nascimento</b><span>Engenheiro, especialista e professor de Energia Solar Fotovoltaica (SENAI/SC)</span></div></div>
 </div></section>
 
-<section class="band" id="duvidas"><div class="wrap" style="max-width:820px">
-<h2>Dúvidas frequentes</h2>
-<details><summary>Quanto eu economizo com energia solar?</summary><p>A economia pode chegar a 90% da conta de luz. Sempre fica uma pequena taxa mínima da distribuidora, por isso a conta não chega a zero.</p></details>
-<details><summary>E em dias nublados ou à noite?</summary><p>O sistema gera menos em dias nublados e nada à noite. A energia que sobra durante o dia vira crédito na distribuidora e é usada nesses momentos.</p></details>
-<details><summary>Quem cuida da homologação?</summary><p>A GKOL cuida de toda a homologação com a distribuidora, sem custo para você.</p></details>
-<details><summary>Dá para financiar?</summary><p>Sim. Trabalhamos com Sicredi, Sicoob, Viacredi, Unicred, Cecred e BV Financeira, além do parcelamento no cartão.</p></details>
-<details><summary>Qual é a garantia?</summary><p>Os módulos têm garantia de até 30 anos, e os equipamentos são certificados pelo INMETRO.</p></details>
-<details><summary>Consigo acompanhar quanto estou gerando?</summary><p>Sim. Você acompanha a geração pelo aplicativo de monitoramento, direto no celular.</p></details>
-<details><summary>A instalação pode danificar o meu telhado?</summary><p>Não. A equipe avalia o telhado na visita técnica e usa fixações próprias para cada tipo de telha.</p></details>
-<details><summary>Vocês atendem empresas e indústrias?</summary><p>Sim. Fazemos projetos comerciais, industriais e usinas, além de consultoria em eficiência energética.</p></details>
+<section class="band"><div class="faq">
+<div class="head rv" style="justify-content:center;text-align:center"><div><h2>Dúvidas rápidas</h2></div></div>
+<details class="rv"><summary>A conta zera?</summary><p>Não chega a zero: fica a taxa mínima da distribuidora. A economia pode chegar a 90%.</p></details>
+<details class="rv"><summary>E à noite ou com chuva?</summary><p>A energia que sobra de dia vira crédito e é usada nesses momentos.</p></details>
+<details class="rv"><summary>Quem cuida da papelada?</summary><p>A GKOL faz toda a homologação com a distribuidora, e ela já está inclusa no projeto.</p></details>
+<details class="rv"><summary>Quem garante os equipamentos?</summary><p>Placas, inversores e demais componentes têm a garantia dos próprios fabricantes, com prazos e coberturas definidos por cada um. A GKOL garante o serviço de instalação que executou.</p></details>
+<details class="rv"><summary>Dá para financiar?</summary><p>Sim, com os bancos e cooperativas parceiros. A GKOL também tem condições de pagamento: fale com a gente no WhatsApp.</p></details>
 </div></section>
 
-<section class="final band"><div class="wrap">
-<h2>Peça seu orçamento grátis hoje.</h2>
-<div class="cta"><a class="btn wa" href="https://wa.me/5548996215791?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20gr%C3%A1tis." target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn ghost" href="tel:+554832634546">Ligar (48) 3263-4546</a></div>
+<section class="final band"><img src="img/capa/bora-economizar.webp" width="1920" height="642" alt="" loading="lazy"><div class="wrap">
+<h2>Bora economizar?</h2>
+<p>Mande uma foto da sua conta e receba sua proposta.</p>
+<a class="btn wa" href="https://wa.me/5548996215791?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20gr%C3%A1tis." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chamar no WhatsApp</a>
 </div></section>
 </main>
 
 <footer class="band"><div class="wrap">
-<div><h3>GKOL Soluções em Energia Solar</h3><p>Energia solar residencial, comercial e industrial em Tijucas/SC e região, desde 2017.</p></div>
-<div><h3>Contato</h3><p>WhatsApp: <a href="https://wa.me/5548996215791" target="_blank" rel="noopener">(48) 99621-5791</a><br>Telefone: <a href="tel:+554832634546">(48) 3263-4546</a><br>E-mail: <a href="mailto:comercial@gkol.com.br">comercial@gkol.com.br</a><br>Instagram: <a href="https://www.instagram.com/gkol_energiasolar/" target="_blank" rel="noopener">@gkol_energiasolar</a></p></div>
-<div><h3>Endereço</h3><p>R. Geraldo Rebelo, 2065<br>Universitário · Tijucas/SC<br>CEP 88201-570<br><a href="https://www.google.com/maps/search/?api=1&query=R.+Geraldo+Rebelo%2C+2065%2C+Tijucas+SC" target="_blank" rel="noopener">Ver no mapa</a></p></div>
+<div><b>GKOL Energia Solar</b>CNPJ 11.169.384/0001-97<br>Aberta em setembro de 2009<br>Empresa de Tijucas, Santa Catarina</div>
+<div><b>Fale com a gente</b><a href="https://wa.me/5548996215791" target="_blank" rel="noopener">WhatsApp (48) 99621-5791</a><br><a href="tel:+554832634546">(48) 3263-4546</a><br><a href="mailto:comercial@gkol.com.br">comercial@gkol.com.br</a></div>
+<div><b>Endereço</b>R. Geraldo Rebelo, 2065<br>Universitário · Tijucas/SC<br>CEP 88201-570</div>
+<div><b>Redes</b><a href="https://www.instagram.com/gkol_energiasolar/" target="_blank" rel="noopener">Instagram @gkol_energiasolar</a></div>
 <p class="copy">© 2026 GKOL Soluções em Energia Solar</p>
 </div></footer>
 
+<a class="float" href="https://wa.me/5548996215791?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20GKOL." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#wa"/></svg></a>
+
 <script>
 {
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.documentElement.classList.add('js');
+const hdr=document.getElementById('hdr');
+const onScroll=()=>hdr.classList.toggle('solid',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io2.unobserve(e.target);const el=e.target,n=+el.dataset.n,from=n>1000?n-30:0,t0=performance.now();
+ const step=t=>{const k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(from+(n-from)*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};if(reduce)el.textContent=n;else requestAnimationFrame(step)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>io2.observe(el));
+const gal=document.getElementById('gal'),stepW=()=>gal.querySelector('figure').offsetWidth+16;
+document.getElementById('prev').onclick=()=>gal.scrollBy({left:-stepW(),behavior:'smooth'});
+document.getElementById('next').onclick=()=>gal.scrollBy({left:stepW(),behavior:'smooth'});
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();gal.scrollBy({left:stepW(),behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();gal.scrollBy({left:-stepW(),behavior:'smooth'})}});
 const fmt=n=>'R$ '+Math.round(n).toLocaleString('pt-BR');
-const st={tipo:'Casa',cidade:'Tijucas'};
 const conta=document.getElementById('conta');
-const TARIFA=0.95, KWH_PAINEL=60, ECON=0.85;
-function calc(){
-  const v=+conta.value, eco=v*ECON, kwh=v/TARIFA, pan=Math.max(4,Math.ceil(kwh/KWH_PAINEL));
-  document.getElementById('contaV').textContent=fmt(v)+(v>=5000?' ou mais':'');
-  document.getElementById('rEco').textContent=fmt(eco);
-  document.getElementById('rAno').textContent=fmt(eco*12);
-  document.getElementById('rPan').textContent=pan;
-  const msg=`Olá! Fiz a simulação no site da GKOL.\nConta de luz: ${fmt(v)}${v>=5000?' ou mais':''} por mês\nImóvel: ${st.tipo}\nCidade: ${st.cidade}\nEstimativa: ${pan} painéis e economia de ${fmt(eco)} por mês.\nQuero um orçamento.`;
-  document.getElementById('send').href='https://wa.me/5548996215791?text='+encodeURIComponent(msg);
-}
-conta.addEventListener('input',calc);
-document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{
-  const b=e.target.closest('button'); if(!b)return;
-  g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  st[g.dataset.k]=b.textContent; calc();
-}));
-document.getElementById('f').addEventListener('submit',e=>e.preventDefault());
-calc();
+function calc(){const v=+conta.value,eco=v*.85,pan=Math.max(4,Math.ceil(v/.95/60)),mais=v>=5000?' ou mais':'';
+ document.getElementById('contaV').textContent=fmt(v)+mais;document.getElementById('rEco').textContent=fmt(eco);document.getElementById('rAno').textContent=fmt(eco*12);document.getElementById('rPan').textContent=pan;
+ document.getElementById('send').href='https://wa.me/5548996215791?text='+encodeURIComponent(`Olá! Fiz a simulação no site da GKOL.\nConta de luz: ${fmt(v)}${mais} por mês\nEstimativa: ${pan} painéis e economia de ${fmt(eco)} por mês.\nQuero uma proposta.`)}
+conta.addEventListener('input',calc);calc();
 }
 </script>
 </body>
